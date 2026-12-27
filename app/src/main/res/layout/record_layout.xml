@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Date/Time: "
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/date_time_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="First Check: "
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/first_check_value_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Multiplier: "
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/multiplier_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Penalty: "
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/penalty_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Minimum Check: "
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/minimum_check_value_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Successful Checkins: "
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/successful_checkins_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Unsuccessful Checkins: "
+        android:textStyle="bold"/>
+
+    <TextView
+        android:id="@+id/unsuccessful_checkins_label"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+</LinearLayout>

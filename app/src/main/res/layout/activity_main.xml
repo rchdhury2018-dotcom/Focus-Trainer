@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fillViewport="true"
+    android:scrollbars="vertical">
+<androidx.constraintlayout.widget.ConstraintLayout
+
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Focus Trainer By Ryan Chowdhury"
+        android:textSize="40sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/start_default_btn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="Start Default Session"
+        android:textSize="20sp"
+        android:onClick="start_default"
+        app:layout_constraintTop_toBottomOf="@id/title"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/start_session_btn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="Start Custom Session"
+        android:textSize="20sp"
+        android:onClick="custom_session_btn"
+        app:layout_constraintTop_toBottomOf="@id/start_default_btn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/records_btn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="Records"
+        android:textSize="20sp"
+        android:onClick="records_btn"
+        app:layout_constraintTop_toBottomOf="@id/start_session_btn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/logout_btn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="Logout"
+        android:textSize="20sp"
+        app:layout_constraintTop_toBottomOf="@id/records_btn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/leaderboard_btn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="Leaderboard"
+        android:textSize="20sp"
+        app:layout_constraintTop_toBottomOf="@id/logout_btn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <Button
+        android:id="@+id/top_contender_advice_btn"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:padding="16dp"
+        android:text="Top Contender Advice"
+        android:textSize="24sp"
+        android:onClick="top_contender_btn"
+        app:layout_constraintTop_toBottomOf="@id/leaderboard_btn"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="24dp" />
+
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>

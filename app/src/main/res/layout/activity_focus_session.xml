@@ -1,0 +1,288 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".FocusSession">
+
+    <TextView
+        android:id="@+id/focus_title"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Focus Trainer"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.02"
+        android:textSize="30sp"
+        android:textStyle="bold"
+        />
+    <TextView
+        android:id="@+id/focus_subtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Configure Session"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/focus_title"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.02"
+        android:textSize="25sp"
+        android:textStyle="bold"
+        />
+
+    <TextView
+        android:id="@+id/first_check_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="First Check"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/focus_subtitle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.05"
+        />
+
+    <RadioGroup
+        android:id="@+id/first_check_options"
+        app:layout_constraintTop_toBottomOf="@id/first_check_text"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/fifteen_sec_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="15 sec"
+            android:onClick="first_check_options"/>
+
+        <RadioButton
+            android:id="@+id/one_min_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="1 min"
+            android:onClick="first_check_options"/>
+
+        <RadioButton
+            android:id="@+id/two_min_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="2 min"
+            android:onClick="first_check_options"/>
+
+        <RadioButton
+            android:id="@+id/three_min_btn"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="3 min"
+            android:onClick="first_check_options"/>
+
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/focus_multiplier_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Focus Multiplier"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/first_check_text"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.1"
+        />
+
+    <RadioGroup
+        android:id="@+id/focus_multiplier_options"
+        app:layout_constraintTop_toBottomOf="@id/focus_multiplier_text"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/one_times"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="1x"
+            android:onClick="focus_mult_options"/>
+
+        <RadioButton
+            android:id="@+id/one_point_five_times"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="1.5x"
+            android:onClick="focus_mult_options"/>
+
+        <RadioButton
+            android:id="@+id/two_times"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="2x"
+            android:onClick="focus_mult_options"/>
+
+        <RadioButton
+            android:id="@+id/four_times"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="4x"
+            android:onClick="focus_mult_options"/>
+
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/unfocused_penalty_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Unfocused Penalty"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/focus_multiplier_options"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.01"
+        />
+
+    <RadioGroup
+        android:id="@+id/unfocused_penalty_options"
+        app:layout_constraintTop_toBottomOf="@id/unfocused_penalty_text"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/reset_penalty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="Reset"
+            android:onClick="unfocused_penalty_options"/>
+
+        <RadioButton
+            android:id="@+id/zero_point_twenty_five_penalty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="0.25x"
+            android:onClick="unfocused_penalty_options"/>
+
+        <RadioButton
+            android:id="@+id/zero_point_five_penalty"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="0.5x"
+            android:onClick="unfocused_penalty_options"/>
+
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/minimum_check_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Minimum Check-In"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintTop_toBottomOf="@id/unfocused_penalty_options"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintVertical_bias="0.01"
+        />
+
+    <RadioGroup
+        android:id="@+id/minimum_check_options"
+        app:layout_constraintTop_toBottomOf="@id/minimum_check_text"
+        android:orientation="horizontal"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content">
+
+        <RadioButton
+            android:id="@+id/minimum_fifteen_seconds"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="15 sec"
+            android:onClick="minimum_check_options"/>
+
+        <RadioButton
+            android:id="@+id/minimum_thirty_seconds"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="30 sec"
+            android:onClick="minimum_check_options"/>
+
+        <RadioButton
+            android:id="@+id/minimum_one_minute"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:text="1 min"
+            android:onClick="minimum_check_options"/>
+
+        <RadioButton
+            android:id="@+id/minimum_first_check"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="15sp"
+            android:text="First Check"
+            android:onClick="minimum_check_options"/>
+
+    </RadioGroup>
+
+    <TextView
+        android:id="@+id/sample_schedule"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/minimum_check_options"
+        app:layout_constraintBottom_toTopOf="@id/save_default"
+        android:text=""
+        />
+
+    <CheckBox
+        android:id="@+id/save_default"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Save as Default Configuration"
+        app:layout_constraintTop_toBottomOf="@id/sample_schedule"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+
+        />
+
+    <CheckBox
+        android:id="@+id/background_toggle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/save_default"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="Use blue background for session" />
+
+    <Button
+        android:id="@+id/start_session_btn"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        app:layout_constraintTop_toBottomOf="@id/background_toggle"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:text="Start Session"
+        android:onClick="start_session"
+        />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
+</ScrollView>
